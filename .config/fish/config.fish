@@ -8,3 +8,7 @@ if type -q batcat
 else if type -q bat
     alias cat bat
 end
+
+function fish_title
+    echo "Stone Toad"
+end
